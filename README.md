@@ -82,4 +82,4 @@ Python · PyTorch · scikit-learn · OpenCV · scikit-image · NumPy · Matplotl
 ## Auteure
 
 **Boutayna Metarfi**, ENSA de Fès, Ingénierie logicielle et Intelligence Artificielle
-Module Techniques d'Intelligence Artificielle (2025/2026), encadrant : Pr. Mohammed Bekkali
+Module Techniques d'Intelligence Artificielle (2025/2026)
