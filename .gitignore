@@ -1,0 +1,15 @@
+# Dataset (à télécharger depuis Kaggle, voir README)
+data/raw/
+data/processed/
+
+# IDE / Python
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+
+# Contenu LinkedIn
+video_src/
+*.mp4
+miniature_linkedin.png
